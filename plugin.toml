@@ -1,0 +1,22 @@
+# A theme plugin is data only: no `wasm`, no capabilities, nothing to compile.
+# The theme files are generated from themes-src/palettes.py (python3 themes-src/generate.py).
+id = "crossfield.plumbago-theme"
+name = "Plumbago Theme"
+version = "0.1.0"
+description = "A strict theme pair, dark and light: neutral graphite greys, one indigo accent, no italics, and syntax hues spread so that keywords, functions, types, variables and fields never blur in any language."
+change-notes = "0.1.0 — first release: Plumbago and Plumbago Light, graphite surfaces with an indigo accent, well-separated syntax colours in every language, no italics."
+authors = ["crossfield"]
+homepage = "https://github.com/dextromethorphanum/openidea-plumbago-theme"
+license = "Apache-2.0"
+categories = ["themes"]
+icon = "icons/plugin.svg"
+icon-dark = "icons/plugin_dark.svg"
+engines.openidea = "^1.2"
+
+[[contributes.themes]]
+path = "themes/plumbago.theme.json"
+editor-scheme = "themes/plumbago.scheme.json"
+
+[[contributes.themes]]
+path = "themes/plumbago-light.theme.json"
+editor-scheme = "themes/plumbago-light.scheme.json"
