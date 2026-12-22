@@ -1,0 +1,6 @@
+/dist
+*.oiplugin
+*.key
+/.openidea/
+__pycache__/
+/themes-src/preview.html
