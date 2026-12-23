@@ -274,6 +274,13 @@ UPRIGHT = {
     "--syn-docstring-italic": "normal",
 }
 
+# Tokens the IDE reads that the template does not list, the same in every theme.
+EXTRA = {
+    **UPRIGHT,
+    # `run(data: $data)`: unset, the name takes the parameter colour and blurs with `$data`.
+    "--syn-php-named-argument": "var(--syn-keyword-arg)",
+}
+
 PLUMBAGO = {
     "island": "#1e1e20", "frame": "#17171a", "elev": "#212124", "popup": "#252528",
     "dialog": "#1e1e20", "field": "#2a2a2e", "control": "#29292d", "control_hover": "#313136",
@@ -299,7 +306,7 @@ PLUMBAGO = {
     "inlay_bg": "#2a2a2e", "breakpoint": "#3d2529",
     "wave_error": "#f0616d", "wave_warning": "#d9a843",
     "comment_style": "normal",
-    "extra": UPRIGHT,
+    "extra": EXTRA,
     "syn": {
         "keyword": "#78a2e8",          # steel blue
         "string": "#9cc49a",           # sage
@@ -375,7 +382,7 @@ PLUMBAGO_LIGHT = {
     "inlay_bg": "#00000010", "breakpoint": "#fae6e6",
     "wave_error": "#d42a2a", "wave_warning": "#b57f10",
     "comment_style": "normal",
-    "extra": UPRIGHT,
+    "extra": EXTRA,
     "syn": {
         "keyword": "#2f5fc4",          # steel blue
         "string": "#3f7a3d",           # sage

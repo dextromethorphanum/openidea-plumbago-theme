@@ -32,9 +32,9 @@ def fill(template, tokens, used):
 
 
 def add_extra(scheme, extra):
-    """Append tokens the template does not list (font styles the IDE reads with a default)."""
+    """Append tokens the template does not list (the IDE reads them with a default)."""
     end = scheme.rindex("\n  }\n}")
-    body = scheme[:end] + ",\n\n    // Font styles (read by the IDE, not in the template; the default is italic)\n"
+    body = scheme[:end] + ",\n\n    // Read by the IDE, not in the template (font styles are italic by default)\n"
     body += ",\n".join('    "%s": "%s"' % kv for kv in extra.items())
     return body + scheme[end:]
 

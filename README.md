@@ -45,7 +45,7 @@ Needs plugin API 1.2 or later.
 | Strings | `#9cc49a` | `#3f7a3d` | sage |
 | Numbers | `#e59b7b` | `#b0461d` | coral |
 | Variables, parameters | `#c49ae0` | `#8640b8` | lilac |
-| Fields, constants, enum cases | `#e48fab` | `#b02f6a` | rose |
+| Fields, constants, enum cases, named arguments | `#e48fab` | `#b02f6a` | rose |
 | Annotations, decorators | `#98904a` | `#54481e` | dark olive |
 | Comments | `#82868f` | `#6f6f79` | grey, upright |
 

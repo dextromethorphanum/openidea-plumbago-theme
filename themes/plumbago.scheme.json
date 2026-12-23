@@ -162,10 +162,11 @@
     "--terminal-ansi-bright-cyan": "#84d6e6",
     "--terminal-ansi-bright-white": "#f0f0f2",
 
-    // Font styles (read by the IDE, not in the template; the default is italic)
+    // Read by the IDE, not in the template (font styles are italic by default)
     "--syn-constant-italic": "normal",
     "--syn-static-italic": "normal",
     "--syn-doc-comment-italic": "normal",
-    "--syn-docstring-italic": "normal"
+    "--syn-docstring-italic": "normal",
+    "--syn-php-named-argument": "var(--syn-keyword-arg)"
   }
 }
